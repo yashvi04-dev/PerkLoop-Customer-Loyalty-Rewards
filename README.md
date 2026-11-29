@@ -1,4 +1,4 @@
-﻿# PerkLoop â€” Customer Loyalty Rewards System
+﻿# PerkLoop ” Customer Loyalty Rewards System
 
 ### Unbox. Earn. Repeat.
 
