@@ -1,6 +1,6 @@
 ﻿# ASSUMPTIONS.md
 
-## PerkLoop â€” Customer Loyalty Rewards System
+## PerkLoop - Customer Loyalty Rewards System
 
 The client provided a broad requirement for a customer loyalty system for physical products sold in boxes. Several business rules, technical requirements and operational processes were unspecified.
 
