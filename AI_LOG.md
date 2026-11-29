@@ -1,5 +1,5 @@
 # AI interaction log
-This is a starter record of actual interactions and build review, not a claim of student testing. Add your own observations and exact prompts from subsequent tests.
+Paraphrased interactions and source review, not a claim of student testing.
 
 1. User supplied assignment requirements. AI proposed a full-stack JavaScript architecture. User clarified PHP was mandatory; stack changed to Core PHP/MySQL.
 2. User explained lab lacks XAMPP but provides phpMyAdmin and Ubuntu document root. AI revised setup to portable PHP with configurable database credentials. Exact lab server remains unverified.
@@ -8,5 +8,6 @@ This is a starter record of actual interactions and build review, not a claim of
 5. Build review: AI error handler called db() again while handling database errors, potentially masking the original exception if connection failed. Detected by source inspection; fixed by guarding rollback with try/catch. Runtime database test pending.
 6. Build verification: PHP lint was executed; database integration could not be executed because PDO MySQL is unavailable. No claim of end-to-end success. The initial JavaScript stack mistake and error-handler issue above are genuine corrections; student should independently verify and document further issues.
 
-## Next prompt to use during testing
-Act as a PHP security and QA reviewer. Review this repository against the assignment. Identify reproducible failures, give exact reproduction steps, propose minimal patches, and distinguish verified results from hypotheses. Do not claim tests passed without evidence.
+
+7. User requested Assignment 2 in the same college format with a distinct eye-catching UI. AI reviewed the existing project and found no claim throttling or fulfilment status. Added persistent per-account attempt tracking, code revocation and fulfilment tracking, and a forest/lime visual theme. PHP lint passed; runtime behaviour remains unverified.
+8. AI reviewed the proposed monitoring description: invalid attempts cannot be counted separately by the current schema because it records all attempts without outcomes. Documentation corrected to describe total attempts rather than classified fraud events.

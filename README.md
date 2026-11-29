@@ -1,15 +1,20 @@
-# perkloop
-Factory-issued secret product codes, customer accounts, points wallet, one-time claims, gift requests and owner monitoring.
+# PerkLoop — Unbox. Earn. Repeat.
+A factory loyalty system for boxed physical products. Customers register, claim concealed single-use product codes, earn points and request a factory gift. The owner issues and revokes codes, monitors balances and activity, and marks reward requests fulfilled.
 
-Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build step.
+## Stack
+Core PHP 8+, MySQL/MariaDB (PDO MySQL), HTML, custom CSS, Apache. No build tools.
 
-## Setup
-1. Copy this folder into `C:/xampp/htdocs/perkloop` or your Ubuntu domain document root.
-2. Start Apache and MySQL (on Ubuntu use the existing services). Import `schema.sql` in phpMyAdmin. If database creation is restricted, select your assigned database and import without the CREATE DATABASE and USE lines.
-3. Copy `config.example.php` to `config.local.php`; set database credentials and a strong admin password. Do not commit this file.
-4. Open `http://localhost/perkloop/` (or your assigned domain).
-5. Use HTTPS outside localhost. PHP requires pdo_mysql and fileinfo.
+## Setup and run
+1. Extract the `perkloop` folder into `C:/xampp/htdocs/` or the assigned Ubuntu Apache document root.
+2. Start Apache and MySQL. Import `schema.sql` in phpMyAdmin into a fresh database. If database creation is restricted, select the assigned database and remove the CREATE DATABASE and USE statements before import.
+3. Copy `config.example.php` to `config.local.php`. Set database host, name, username, password and a strong owner password. Never commit local configuration. `.env.example` documents placeholders; PHP reads the local PHP configuration instead.
+4. Open http://localhost/perkloop/ and http://localhost/perkloop/admin.php. Use the assigned domain on Ubuntu. HTTPS required outside localhost.
+5. Sign in as owner, generate a 100-point code and copy it (shown once). Register a customer, claim the code, attempt reuse, request the 100-point gift and mark it fulfilled in the owner dashboard.
 
-No deployed URL yet. See tests.md for verification status.
+## Documentation
+- [Assumptions](ASSUMPTIONS.md)
+- [AI interaction log](AI_LOG.md)
+- [Architecture and diagrams](ARCHITECTURE.md)
+- [Tests and results](tests.md)
 
-Open admin.php to issue a code, then register a customer and claim it on index.php.
+Deployment: no public deployed URL available. Local integration testing is pending; see tests.md.
