@@ -1,6 +1,6 @@
 ﻿# AI_LOG.md
 
-## PerkLoop â€” Customer Loyalty Rewards System
+## PerkLoop - Customer Loyalty Rewards System
 
 ### AI Tool Used: ChatGPT
 
