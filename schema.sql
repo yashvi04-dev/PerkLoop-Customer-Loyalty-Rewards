@@ -6,3 +6,9 @@ CREATE TABLE ledger(id BIGINT AUTO_INCREMENT PRIMARY KEY,customer_id BIGINT NOT 
 CREATE TABLE claim_attempts(id BIGINT AUTO_INCREMENT PRIMARY KEY, customer_id BIGINT NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, INDEX(customer_id,created_at), FOREIGN KEY(customer_id) REFERENCES customers(id));
 ALTER TABLE codes ADD revoked BOOLEAN NOT NULL DEFAULT FALSE;
 ALTER TABLE ledger ADD fulfilled_at DATETIME NULL;
+CREATE TABLE products(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(100) NOT NULL,points INT NOT NULL);
+CREATE TABLE rewards(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(100) NOT NULL,cost INT NOT NULL,stock INT NOT NULL,active BOOLEAN NOT NULL DEFAULT TRUE);
+ALTER TABLE codes ADD product_id INT NULL, ADD batch VARCHAR(32) NULL, ADD FOREIGN KEY(product_id) REFERENCES products(id);
+ALTER TABLE claim_attempts ADD outcome VARCHAR(20) NOT NULL DEFAULT 'pending';
+INSERT INTO products(name,points) VALUES ('Everyday essentials',100),('Premium collection',250),('Family pack',150);
+INSERT INTO rewards(name,cost,stock) VALUES ('Eco tote',100,20),('Gift voucher',300,20),('Mystery box',500,10);
