@@ -6,7 +6,7 @@
 
 The following log documents ten key AI-assisted development interactions, design decisions, identified mistakes and corrective actions. Prompts are paraphrased from the actual development conversation.
 
-## Interaction 1 â€” Technology Stack Selection
+## Interaction 1 - Technology Stack Selection
 
 **Prompt:** Develop the customer loyalty rewards application according to the college assignment requirements.
 
@@ -20,7 +20,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** AI-generated technology recommendations must be evaluated against actual project constraints.
 
-## Interaction 2 â€” Portable Development Environment
+## Interaction 2 - Portable Development Environment
 
 **Prompt:** Make the application compatible with Windows XAMPP and the college's Ubuntu Apache environment.
 
@@ -30,7 +30,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Result:** The application was successfully opened in the local XAMPP environment. The exact college server configuration remains unverified.
 
-## Interaction 3 â€” Purchase Verification and Security
+## Interaction 3 - Purchase Verification and Security
 
 **Prompt:** Design a secure loyalty system for physical products sold in boxes.
 
@@ -42,7 +42,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Result:** This limitation was documented in ASSUMPTIONS.md.
 
-## Interaction 4 â€” Database Error Handling
+## Interaction 4 - Database Error Handling
 
 **Prompt:** Review the backend implementation for database consistency and error handling.
 
@@ -56,7 +56,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** Error-handling code must also be reviewed for possible failures.
 
-## Interaction 5 â€” Fraud Prevention and Reward Fulfilment
+## Interaction 5 - Fraud Prevention and Reward Fulfilment
 
 **Prompt:** Improve the application to address fraud prevention and factory owner management.
 
@@ -68,7 +68,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** Functional code redemption alone is insufficient for a complete loyalty system.
 
-## Interaction 6 â€” Incorrect Fraud Monitoring Description
+## Interaction 6 - Incorrect Fraud Monitoring Description
 
 **Mistake identified:** The AI initially described the dashboard as capable of separately identifying invalid and suspicious claims.
 
@@ -78,7 +78,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** Dashboard descriptions must match the actual information stored in the database.
 
-## Interaction 7 â€” Complete web application Product Upgrade
+## Interaction 7 - Complete web application Product Upgrade
 
 **Prompt:** Make PerkLoop feel like a complete web application platform with an interesting and understandable customer experience.
 
@@ -90,7 +90,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Decision:** Keep the application single-factory rather than introduce unnecessary multi-tenant complexity.
 
-## Interaction 8 â€” Ledger Description Validation
+## Interaction 8 - Ledger Description Validation
 
 **Prompt:** Review the expanded web application implementation for database field constraints.
 
@@ -104,7 +104,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** Application input validation must respect database constraints.
 
-## Interaction 9 â€” User Interface Redesign
+## Interaction 9 - User Interface Redesign
 
 **Prompt:** Improve the actual interface so it looks like a professional web application product rather than a basic college project.
 
@@ -116,7 +116,7 @@ The following log documents ten key AI-assisted development interactions, design
 
 **Learning:** Successful execution does not automatically guarantee a satisfactory user experience. Actual browser feedback is essential.
 
-## Interaction 10 â€” Local Verification and Submission Preparation
+## Interaction 10 - Local Verification and Submission Preparation
 
 **Prompt:** Guide the local installation, product code generation, owner authentication, documentation and GitHub submission.
 
