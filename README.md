@@ -1,4 +1,6 @@
 # perkloop
+Factory-issued secret product codes, customer accounts, points wallet, one-time claims, gift requests and owner monitoring.
+
 Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build step.
 
 ## Setup
@@ -9,3 +11,5 @@ Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build ste
 5. Use HTTPS outside localhost. PHP requires pdo_mysql and fileinfo.
 
 No deployed URL yet. See tests.md for verification status.
+
+Open admin.php to issue a code, then register a customer and claim it on index.php.
