@@ -1,6 +1,6 @@
 ﻿# ARCHITECTURE.md
 
-## PerkLoop â€” Customer Loyalty Rewards System
+## PerkLoop - Customer Loyalty Rewards System
 
 ## 1. Architecture Overview
 
