@@ -1,6 +1,6 @@
-# tests.md
+﻿# tests.md
 
-## PerkLoop — Testing and Verification Report
+## PerkLoop â€” Testing and Verification Report
 
 ## 1. Testing Objective
 
@@ -33,7 +33,7 @@ PHP 8.4 CLI syntax validation was performed during AI-assisted development.
 | config.example.php | PHP syntax validation | PASS |
 | index.php | PHP syntax validation | PASS |
 
-Syntax checks were repeated following the SaaS extension. The updated customer and factory interface PHP files also passed reported syntax validation.
+Syntax checks were repeated following the web application extension. The updated customer and factory interface PHP files also passed reported syntax validation.
 
 Syntax validation confirms that PHP files contain no detected parsing errors. It does not guarantee correct runtime behaviour.
 
@@ -50,7 +50,7 @@ The application was installed and opened in the student's local XAMPP environmen
 | T05 | Correct owner password | Owner dashboard opens | Factory Studio accessed | PASS |
 | T06 | Product catalogue | Product and assigned points displayed | Premium Chocolate Box displayed with 100 points | PASS |
 | T07 | Reward catalogue | Rewards, costs and stock displayed | Eco tote, Gift voucher and Mystery box displayed | PASS |
-| T08 | Updated SaaS interface | Redesigned dashboard loads | Updated Factory Studio displayed | PASS |
+| T08 | Updated web application interface | Redesigned dashboard loads | Updated Factory Studio displayed | PASS |
 
 ## 5. Customer Functionality Test Plan
 
@@ -124,7 +124,7 @@ These tests evaluate the implemented security controls. Untested controls are no
 | T52 | Keyboard navigation | Forms and controls accessible | Pending |
 | T53 | Success and error feedback | Appropriate messages displayed | Partially verified |
 
-The initial interface was reviewed using actual browser screenshots. The student requested a more professional SaaS-style experience, resulting in revised navigation, spacing, reward illustrations and dashboard presentation.
+The initial interface was reviewed using actual browser screenshots. The student requested a more professional modern experience, resulting in revised navigation, spacing, reward illustrations and dashboard presentation.
 
 ## 10. Database Consistency Verification
 
@@ -150,7 +150,7 @@ Concurrent transaction testing remains pending.
 | Initial monitoring lacked classified outcomes | Added outcome classification | Runtime classification testing pending |
 | Initial reward system used a fixed reward cost | Added configurable reward catalogue | Catalogue display verified |
 | Long reward names could exceed ledger field capacity | Added reward name length validation | Boundary testing pending |
-| Initial interface lacked desired SaaS appearance | Redesigned customer and owner interfaces | Updated owner interface observed |
+| Initial interface lacked desired web application appearance | Redesigned customer and owner interfaces | Updated owner interface observed |
 
 ## 12. Testing Limitations
 

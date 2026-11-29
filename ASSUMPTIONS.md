@@ -1,6 +1,6 @@
-# ASSUMPTIONS.md
+﻿# ASSUMPTIONS.md
 
-## PerkLoop — Customer Loyalty Rewards System
+## PerkLoop â€” Customer Loyalty Rewards System
 
 The client provided a broad requirement for a customer loyalty system for physical products sold in boxes. Several business rules, technical requirements and operational processes were unspecified.
 
@@ -104,8 +104,8 @@ The owner is responsible for securely copying and printing the generated codes.
 
 | Membership | Lifetime earned points |
 |---|---:|
-| Bronze | 0–499 |
-| Silver | 500–1499 |
+| Bronze | 0â€“499 |
+| Silver | 500â€“1499 |
 | Gold | 1500 and above |
 
 **Reason:** Membership progression encourages repeat purchases and makes the customer experience more engaging.
@@ -190,7 +190,7 @@ Blocked attempts are not stored, and interrupted requests may remain pending. Au
 
 **Gap:** The client did not specify branding, visual style or interface requirements.
 
-**Decision:** PerkLoop uses a modern SaaS-inspired interface with forest green and electric lime branding, colourful reward illustrations, digital membership cards, progress indicators and responsive navigation.
+**Decision:** PerkLoop uses a modern professional interface with forest green and electric lime branding, colourful reward illustrations, digital membership cards, progress indicators and responsive navigation.
 
 The customer portal and Factory Studio have distinct layouts.
 
@@ -220,7 +220,7 @@ The database schema is intended for a fresh installation. HTTPS is required outs
 
 **Gap:** The client did not specify whether the system should serve multiple factories.
 
-**Decision:** PerkLoop is a single-factory loyalty platform with a SaaS-style interface.
+**Decision:** PerkLoop is a single-factory loyalty platform with a modern interface.
 
 **Reason:** Supporting one factory satisfies the stated client requirement while avoiding unnecessary multi-tenant complexity.
 

@@ -1,6 +1,6 @@
-# ARCHITECTURE.md
+﻿# ARCHITECTURE.md
 
-## PerkLoop — Customer Loyalty Rewards System
+## PerkLoop â€” Customer Loyalty Rewards System
 
 ## 1. Architecture Overview
 
@@ -10,8 +10,8 @@ The application separates the user interface, server-side business logic and per
 
 The system provides two distinct interfaces:
 
-- Customer Portal — purchase verification, points wallet, membership progression and reward redemption.
-- Factory Studio — product management, code generation, reward management, monitoring and fulfilment.
+- Customer Portal â€” purchase verification, points wallet, membership progression and reward redemption.
+- Factory Studio â€” product management, code generation, reward management, monitoring and fulfilment.
 
 ## 2. Technology Stack and Justification
 
@@ -21,7 +21,7 @@ The system provides two distinct interfaces:
 | MySQL/MariaDB | Database | Supports transactions, unique constraints, foreign keys and row-level locking |
 | PDO | Database communication | Supports prepared statements and transaction management |
 | HTML5 | Page structure | Standard browser compatibility |
-| CSS3 | Interface design | Enables responsive layouts and custom SaaS branding |
+| CSS3 | Interface design | Enables responsive layouts and custom web application branding |
 | JavaScript | Client-side interaction | Improves usability without requiring additional frameworks |
 | Apache | Web server | Compatible with the college laboratory environment |
 | Git | Version control | Records incremental development and corrections |
@@ -282,8 +282,8 @@ Membership levels are calculated using lifetime earned points rather than the av
 
 | Tier | Lifetime earned points |
 |---|---:|
-| Bronze | 0–499 |
-| Silver | 500–1499 |
+| Bronze | 0â€“499 |
+| Silver | 500â€“1499 |
 | Gold | 1500 and above |
 
 This allows customers to spend points without losing their membership status.
@@ -368,4 +368,4 @@ PerkLoop combines a customer-friendly loyalty experience with practical factory 
 
 The architecture prioritises transaction consistency, single-use product verification, transparent points accounting, portability and understandable implementation.
 
-The current system is an academic SaaS-style prototype rather than a fully production-ready commercial service.
+The current system is an academic modern prototype rather than a fully production-ready commercial service.

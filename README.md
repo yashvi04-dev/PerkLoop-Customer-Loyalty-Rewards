@@ -1,8 +1,8 @@
-# PerkLoop — Customer Loyalty Rewards System
+﻿# PerkLoop â€” Customer Loyalty Rewards System
 
 ### Unbox. Earn. Repeat.
 
-PerkLoop is a SaaS-style customer loyalty rewards platform designed for factories that manufacture and sell physical products in boxes. It converts everyday purchases into reward opportunities through secure, single-use product codes.
+PerkLoop is a modern customer loyalty rewards platform designed for factories that manufacture and sell physical products in boxes. It converts everyday purchases into reward opportunities through secure, single-use product codes.
 
 ## Project Objective
 
@@ -57,7 +57,7 @@ Possession of a concealed product code is treated as evidence of purchase. It do
 | MySQL | Persistent data storage |
 | PDO | Secure database communication |
 | HTML5 | Application structure |
-| CSS3 | Responsive SaaS interface |
+| CSS3 | Responsive web application interface |
 | JavaScript | Interactive user experience |
 | Apache | Web server |
 | Git and GitHub | Version control |
@@ -138,7 +138,7 @@ The schema is intended for a fresh installation. Do not import it over an existi
 
 ## User Interface
 
-PerkLoop uses a custom SaaS-inspired design featuring:
+PerkLoop uses a custom professional design featuring:
 
 - Forest green and electric lime branding.
 - Responsive dashboard navigation.
@@ -187,10 +187,10 @@ The source code is intended for submission through a public GitHub repository.
 
 ## Academic Submission
 
-Assignment 2 — Customer Loyalty Rewards System
+Assignment 2 â€” Customer Loyalty Rewards System
 
 Developed as an AI-assisted academic project with documented design decisions, iterative development, testing and version control.
 
 ---
 
-**PerkLoop — Good things come in boxes.**
+**PerkLoop â€” Good things come in boxes.**
