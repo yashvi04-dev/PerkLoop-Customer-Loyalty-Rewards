@@ -109,11 +109,6 @@ The schema is intended for a fresh installation. Do not import it over an existi
 5. Configure the database credentials and owner password.
 6. Access the application through the configured server URL.
 
-## Application URLs
-
-- Customer Portal: http://localhost/perkloop/
-- Factory Studio: http://localhost/perkloop/admin.php
-
 ## Customer Workflow
 
 1. Register or sign in.
