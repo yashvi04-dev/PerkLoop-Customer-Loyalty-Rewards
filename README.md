@@ -187,10 +187,10 @@ The source code is intended for submission through a public GitHub repository.
 
 ## Academic Submission
 
-Assignment 2 â€” Customer Loyalty Rewards System
+Assignment 2 - Customer Loyalty Rewards System
 
 Developed as an AI-assisted academic project with documented design decisions, iterative development, testing and version control.
 
 ---
 
-**PerkLoop â€” Good things come in boxes.**
+**PerkLoop - Good things come in boxes.**
