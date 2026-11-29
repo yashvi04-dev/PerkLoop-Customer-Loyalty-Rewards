@@ -1,11 +1,14 @@
 # Assumptions and reasons
 - Purchase proof: a random 24-hex-character secret inside a sealed box is a proxy for possession, not proof of payment. Concealment avoids exposing codes on shelves; no retailer integration is required. Stolen or copied codes can still be claimed first.
 - Identity: one account per email with hashed passwords; no email verification or recovery, to keep the prototype independent of mail services.
-- Points: owner selects 1–1000 points per code; a single factory gift costs 100 points. Fixed reward simplifies demonstration and accounting. No cash conversion, transfers, refunds or expiry.
+- Points: owner assigns 1–1000 points per product, snapshotted at code generation. Rewards have individual costs and finite stock to prevent overbooking. Lifetime earned points determine Bronze (<500), Silver (500–1499), Gold (1500+); tiers are recognition only. No cash conversion, transfers, refunds or expiry.
 - Fulfilment: owner contacts customer manually using account email and marks the request fulfilled; no shipping integration or address collection.
-- Code issuance: one code at a time, shown once, digest stored; owner prints it securely. Unclaimed codes may be revoked to handle printing errors. No bulk printing.
+- Code issuance: 1–100 codes per batch, shown once, digest stored; owner prints it securely. Unclaimed codes may be revoked to handle printing errors. Owner copies the batch text for secure printing; no printing integration.
 - Fraud: transaction row locks prevent reuse; conditional debit prevents overspending. Ten claim attempts per account per rolling ten minutes, including successes, limits guessing. Accounts can be created freely, so this is not a comprehensive anti-abuse system.
-- Monitoring: owner sees totals, latest 100 ledger entries and latest 100 codes, plus total attempts (not classified by outcome). This keeps the dashboard simple; no automated fraud alerts.
+- Monitoring: owner sees totals, latest 100 ledger entries and latest 100 codes, plus attempt counts grouped by success, duplicate, invalid, pending or error. This keeps the dashboard simple; no automated fraud alerts.
 - Access: one locally configured owner password, session authentication and CSRF protection; HTTPS required outside localhost. No production login throttling or MFA.
 - Deployment: PHP/MySQL on XAMPP or existing Ubuntu Apache; no build tools. Use a fresh database for this schema.
 - Retention: records retained indefinitely for audit; production retention and account deletion policy not implemented.
+- Catalogue management: products are append-only; rewards can be created and hidden, not edited or deleted. Existing code values and ledger descriptions remain stable. No automated stock replenishment.
+- Attempt outcomes are monitoring signals, not definitive evidence of fraud. Blocked attempts are not stored; interrupted requests can remain pending.
+- Single factory deployment, not multi-tenant SaaS. No payment, real voucher issuance, shipping, email delivery or production identity verification.

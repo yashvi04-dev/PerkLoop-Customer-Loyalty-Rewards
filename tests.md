@@ -29,3 +29,15 @@ PHP CLI syntax checks passed for admin.php, common.php, config.example.php and i
 | Owner marks gift fulfilled | Customer sees fulfilled status | Pending |
 | Unauthorized owner action / invalid CSRF | No mutation | Pending |
 | Compare dashboard totals and ledger | Consistent records | Pending |
+
+## SaaS extension (latest)
+All four PHP files passed `php -l` after the extension. Earlier fixed-gift tests now refer to the seeded Eco tote. Additional tests below are pending.
+
+| Test | Expected | Result |
+|---|---|---|
+| Generate batch of five Premium collection codes | Five unique codes worth 250 each | Pending |
+| Add reward and hide it | Appears then disappears from customer catalogue | Pending |
+| Redeem last stock concurrently | At most one succeeds | Pending |
+| Claim 500 lifetime points then spend | Silver remains | Pending |
+| Invalid and duplicate attempts | Separate outcome counts | Pending |
+| Mobile layout and keyboard navigation | Usable forms and navigation | Pending |
