@@ -1,6 +1,6 @@
 ﻿# tests.md
 
-## PerkLoop â€” Testing and Verification Report
+## PerkLoop - Testing and Verification Report
 
 ## 1. Testing Objective
 
